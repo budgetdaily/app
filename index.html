@@ -117,11 +117,25 @@
             </div>
 
             <div class="app-summary" data-summary>
-              <p class="app-summary-label">Today's balance</p>
-              <p class="app-total-value" data-total>$170.36</p>
-              <p class="app-sub app-over" data-over hidden></p>
+              <div class="app-hero">
+                <div>
+                  <p class="app-summary-label">Today's balance</p>
+                  <p class="app-sub app-over" data-over hidden></p>
+                </div>
+                <p class="app-total-value" data-total>$170.36</p>
+              </div>
+              <div class="app-tiles">
+                <div class="app-tile">
+                  <p><svg viewBox="0 0 12 12"><path d="M6 1v10M1 6h10"/></svg>Added today</p>
+                  <strong>$67.14</strong>
+                </div>
+                <div class="app-tile">
+                  <p><svg viewBox="0 0 14 12"><path d="M.8 1h1.700l1.500 6.700h6.900l1.400-4.900H3"/><circle cx="4.900" cy="10.300" r=".6"/><circle cx="10" cy="10.300" r=".6"/></svg>Spent today</p>
+                  <strong data-spent>$29.25</strong>
+                </div>
+              </div>
               <div class="app-today">
-                <p><strong data-allowance>+$67.14</strong> today · <span data-spent-some><strong data-spent>−$29.25</strong> spent</span><span data-spent-none hidden>Nothing spent</span></p>
+                <p>Breakdown</p>
                 <svg viewBox="0 0 12 7"><path d="m1 1 5 5 5-5"/></svg>
               </div>
             </div>
@@ -165,7 +179,7 @@
             <div class="app-unbudgeted">
               <svg viewBox="0 0 24 20"><path d="M2.500 11.500 5.600 3.800a2 2 0 0 1 1.900-1.300h9a2 2 0 0 1 1.900 1.300l3.100 7.700v4a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2zm0 0h5.300a1 1 0 0 1 .9.600 3.600 3.600 0 0 0 6.600 0 1 1 0 0 1 .9-.600h5.300"/></svg>
               <span>Not budgeted</span>
-              <span>$144.45</span>
+              <span>$189.45</span>
               <svg viewBox="0 0 8 14"><path d="m1.500 1.500 5 5.500-5 5.500"/></svg>
             </div>
 

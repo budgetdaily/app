@@ -147,9 +147,8 @@ if (app && tryIt) {
     const sum = shown.reduce((all, budget) => all + budget.balance, 0);
     roll(total, signed(sum));
     total.classList.toggle('is-down', sum < 0);
-    if (spent > 0) roll(spentOutput, `−${money(spent)}`);
-    spentSome.hidden = spent === 0;
-    spentNone.hidden = spent > 0;
+    roll(spentOutput, money(spent));
+    spentOutput.classList.toggle('is-none', spent === 0);
     const over = shown.filter((budget) => budget.balance < 0).length;
     overLine.textContent = `${over} over`;
     overLine.hidden = over === 0;

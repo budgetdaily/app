@@ -1500,8 +1500,13 @@
     color: #98989f;
     font-size: 2.9cqw;
   }
+  .app-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3cqw;
+  }
   .app-summary-label {
-    margin-block-end: 1.2cqw;
     color: #98989f;
     font-size: 3.7cqw;
   }
@@ -1513,21 +1518,54 @@
     font-variant-numeric: tabular-nums;
   }
   .app-over {
-    margin-block-start: 1.6cqw;
+    margin-block-start: 0.6cqw;
+  }
+  .app-tiles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2cqw;
+    margin-block-start: 3.2cqw;
+  }
+  .app-tile {
+    display: grid;
+    gap: 1.2cqw;
+    padding: 2.1cqw;
+    border-radius: 3cqw;
+    background: #2c2c2e;
+    box-shadow: inset 0 0 0 0.13cqw rgb(255 255 255 / 0.07);
+
+    p {
+      display: flex;
+      align-items: center;
+      gap: 1.1cqw;
+      color: #98989f;
+      font-size: 3cqw;
+    }
+    svg {
+      inline-size: 2.9cqw;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.1;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    strong {
+      font-size: 3.7cqw;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+    .is-none {
+      color: #98989f;
+    }
   }
   .app-today {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-block-start: 3.4cqw;
+    margin-block-start: 3.2cqw;
     color: #98989f;
-    font-size: 3.7cqw;
+    font-size: 3.3cqw;
 
-    strong {
-      color: #fff;
-      font-weight: 600;
-      font-variant-numeric: tabular-nums;
-    }
     svg {
       inline-size: 3cqw;
       fill: none;
