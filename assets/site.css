@@ -1489,12 +1489,6 @@
     background: #1c1c1e;
     box-shadow: inset 0 0 0 0.13cqw rgb(255 255 255 / 0.09);
   }
-  .app-summary-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 2cqw;
-  }
   .app-caps {
     color: #8e8e93;
     font-size: 2.7cqw;
@@ -1506,19 +1500,10 @@
     color: #98989f;
     font-size: 2.9cqw;
   }
-  .app-summary-top > div:first-child {
-    padding-block-start: 3.3cqw;
-
-    .app-sub {
-      margin-block-start: 1cqw;
-    }
-  }
-  .app-total {
-    text-align: end;
-
-    .app-sub {
-      margin-block-start: 1.6cqw;
-    }
+  .app-summary-label {
+    margin-block-end: 1.2cqw;
+    color: #98989f;
+    font-size: 3.7cqw;
   }
   .app-total-value {
     font-size: 8.4cqw;
@@ -1527,45 +1512,30 @@
     line-height: 1;
     font-variant-numeric: tabular-nums;
   }
-  .app-tiles {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2.1cqw;
-    margin-block-start: 3.2cqw;
+  .app-over {
+    margin-block-start: 1.6cqw;
   }
-  .app-tile {
-    padding: 2.6cqw 2.4cqw 2.5cqw;
-    border-radius: 2.6cqw;
-    background: #2a2a2d;
-    box-shadow: inset 0 0 0 0.13cqw rgb(255 255 255 / 0.08);
-  }
-  .app-tile-label {
+  .app-today {
     display: flex;
     align-items: center;
-    gap: 1.4cqw;
-    color: #a1a1a8;
-    font-size: 3cqw;
+    justify-content: space-between;
+    margin-block-start: 3.4cqw;
+    color: #98989f;
+    font-size: 3.7cqw;
 
+    strong {
+      color: #fff;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
     svg {
-      inline-size: 3.4cqw;
-      block-size: 3.4cqw;
+      inline-size: 3cqw;
       fill: none;
       stroke: currentColor;
-      stroke-width: 1.6;
+      stroke-width: 1.8;
       stroke-linecap: round;
       stroke-linejoin: round;
     }
-    svg:last-child {
-      inline-size: 2.6cqw;
-      margin-inline-start: auto;
-      color: #6d6d73;
-    }
-  }
-  .app-tile-value {
-    margin-block-start: 1.8cqw;
-    font-size: 3.8cqw;
-    font-weight: 600;
-    font-variant-numeric: tabular-nums;
   }
   .app .is-up {
     color: #30d158;

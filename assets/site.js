@@ -134,6 +134,9 @@ if (app && tryIt) {
 
   const total = app.querySelector('[data-total]');
   const spentOutput = app.querySelector('[data-spent]');
+  const spentSome = app.querySelector('[data-spent-some]');
+  const spentNone = app.querySelector('[data-spent-none]');
+  const overLine = app.querySelector('[data-over]');
   const summary = app.querySelector('[data-summary]');
   const toast = app.querySelector('[data-toast]');
   const status = tryIt.querySelector('[data-try-status]');
@@ -144,7 +147,12 @@ if (app && tryIt) {
     const sum = shown.reduce((all, budget) => all + budget.balance, 0);
     roll(total, signed(sum));
     total.classList.toggle('is-down', sum < 0);
-    roll(spentOutput, money(spent));
+    if (spent > 0) roll(spentOutput, `−${money(spent)}`);
+    spentSome.hidden = spent === 0;
+    spentNone.hidden = spent > 0;
+    const over = shown.filter((budget) => budget.balance < 0).length;
+    overLine.textContent = `${over} over`;
+    overLine.hidden = over === 0;
     for (const budget of shown) {
       const row = rows.get(budget.id);
       const balance = row.querySelector('[data-balance]');
@@ -152,7 +160,7 @@ if (app && tryIt) {
       balance.classList.toggle('is-down', budget.balance < 0);
       roll(row.querySelector('[data-tomorrow]'), signed(budget.balance + budget.allowance));
     }
-    app.setAttribute('aria-label', `The Budgets tab in BudgetDaily: Today's balance of ${signed(sum)} across four budgets, a daily allowance of ${gained(allowance)} and ${money(spent)} spent today.`);
+    app.setAttribute('aria-label', `The Budgets tab in BudgetDaily: Today's balance of ${signed(sum)} across four budgets, with ${money(allowance)} added and ${spent > 0 ? money(spent) : 'nothing'} spent today.`);
   };
 
   // Replays an animation class on an element that may already carry it.

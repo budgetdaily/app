@@ -99,7 +99,7 @@
       <div class="hero-device">
         <div class="device hero-phone" data-tilt>
           <div class="device-screen">
-          <div class="app" data-app role="img" aria-label="The Budgets tab in BudgetDaily: Today's balance of $170.36 across four budgets, a daily allowance of +$67.14 and $29.25 spent today.">
+          <div class="app" data-app role="img" aria-label="The Budgets tab in BudgetDaily: Today's balance of $170.36 across four budgets, with $67.14 added and $29.25 spent today.">
             <div class="app-status">
               <span data-clock>9:41</span>
               <span class="app-status-icons">
@@ -117,33 +117,12 @@
             </div>
 
             <div class="app-summary" data-summary>
-              <div class="app-summary-top">
-                <div>
-                  <p class="app-caps">Budget summary</p>
-                  <p class="app-sub">All 4 budgets included</p>
-                </div>
-                <div class="app-total">
-                  <p class="app-total-value" data-total>$170.36</p>
-                  <p class="app-sub">Today's balance</p>
-                </div>
-              </div>
-              <div class="app-tiles">
-                <div class="app-tile">
-                  <p class="app-tile-label">
-                    <svg viewBox="0 0 16 14"><path d="M1 1v12h14M3.6 9.6 7 6.2l2.4 2.4L14 4"/></svg>
-                    Daily allowance
-                    <svg viewBox="0 0 12 7"><path d="m1 1 5 5 5-5"/></svg>
-                  </p>
-                  <p class="app-tile-value is-up" data-allowance>+$67.14</p>
-                </div>
-                <div class="app-tile">
-                  <p class="app-tile-label">
-                    <svg viewBox="0 0 16 14"><path d="M1 1.5h2l1.8 7.6h7.4L13.600 4H4M6 12.2h.01M11 12.200h.01"/></svg>
-                    Spent today
-                    <svg viewBox="0 0 12 7"><path d="m1 1 5 5 5-5"/></svg>
-                  </p>
-                  <p class="app-tile-value is-down" data-spent>$29.25</p>
-                </div>
+              <p class="app-summary-label">Today's balance</p>
+              <p class="app-total-value" data-total>$170.36</p>
+              <p class="app-sub app-over" data-over hidden></p>
+              <div class="app-today">
+                <p><strong data-allowance>+$67.14</strong> today · <span data-spent-some><strong data-spent>−$29.25</strong> spent</span><span data-spent-none hidden>Nothing spent</span></p>
+                <svg viewBox="0 0 12 7"><path d="m1 1 5 5 5-5"/></svg>
               </div>
             </div>
 
@@ -322,7 +301,7 @@
           </div>
           <div class="feature-shots">
             <figure>
-              <a class="shot" href="assets/shots/budgets-800.jpg" data-zoom aria-label="Enlarge screenshot: Budgets tab showing Today&#x27;s balance of $170.36 across four budgets, a daily allowance of +$67.14 and $29.25 spent today"><picture><source type="image/avif" srcset="assets/shots/budgets-400.avif 400w, assets/shots/budgets-800.avif 800w" sizes="(min-width: 52rem) 17rem, 15rem"><img src="assets/shots/budgets-800.jpg" alt="Budgets tab showing Today's balance of $170.36 across four budgets, a daily allowance of +$67.14 and $29.25 spent today" width="800" height="1740" loading="lazy" decoding="async"></picture></a>
+              <a class="shot" href="assets/shots/budgets-800.jpg" data-zoom aria-label="Enlarge screenshot: Budgets tab showing Today&#x27;s balance of $170.36 across four budgets, with $67.14 added and $29.25 spent today"><picture><source type="image/avif" srcset="assets/shots/budgets-400.avif 400w, assets/shots/budgets-800.avif 800w" sizes="(min-width: 52rem) 17rem, 15rem"><img src="assets/shots/budgets-800.jpg" alt="Budgets tab showing Today's balance of $170.36 across four budgets, a daily allowance of +$67.14 and $29.25 spent today" width="800" height="1740" loading="lazy" decoding="async"></picture></a>
               <figcaption>Budgets</figcaption>
             </figure>
           </div>
