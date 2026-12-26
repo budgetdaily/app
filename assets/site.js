@@ -107,7 +107,7 @@ if (app && tryIt) {
   const SEED = [
     { id: 'groceries', name: 'Groceries', allowance: 3000, balance: 1820 },
     { id: 'dining', name: 'Food & Dining', allowance: 1714, balance: 8836 },
-    { id: 'transport', name: 'Transport', allowance: 1000, balance: 2380 },
+    { id: 'transport', name: 'Transport', allowance: 1000, balance: -2120 },
     { id: 'fun', name: 'Entertainment', allowance: 1000, balance: 4000 },
   ];
   const SPENT_SEED = 2925;
